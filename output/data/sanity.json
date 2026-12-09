@@ -1,0 +1,38 @@
+{
+ "no_pid": {
+  "tr": 0.2607783896683441,
+  "ts": 6.99,
+  "Mp": 65.71580819325222,
+  "Ess": 0.08810617194121129,
+  "Vss": 0.9090909090909091,
+  "Vmax": 1.5065073472113837,
+  "ITAE": 5.226492390656476
+ },
+ "rais_table2": {
+  "tr": 0.261,
+  "ts": 6.99,
+  "Mp": 65.7,
+  "Vss": 0.9090909090909091
+ },
+ "literature_stable": {
+  "Gaing 2004 PSO β=1,0": true,
+  "Gaing 2004 PSO β=1,5": true,
+  "Rais 2022 PSO-ITAE": true,
+  "Rais 2022 HCO-ITAE": true,
+  "Kar 2025 GWO-ITAE": true
+ },
+ "sphere_best": {
+  "gwo": 9.77528018023332e-18,
+  "pso": 5.042380555932609e-07
+ },
+ "checks": {
+  "model_no_pid_match_rais": true,
+  "literature_all_stable": true,
+  "gwo_deterministic": true,
+  "pso_deterministic": true,
+  "gwo_within_bounds": true,
+  "budget_equal": true,
+  "gwo_sphere_converge": true,
+  "pso_sphere_converge": true
+ }
+}
